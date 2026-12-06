@@ -1,0 +1,383 @@
+/* ===== Warna & dasar ===== */
+:root {
+  --pink: #ffd3e6;
+  --pink-tua: #fbbfd9;
+  --coklat: #7a4306;
+  --coklat-tua: #5c3204;
+  --coklat-judul: #8a4b08;
+  --kuning: #ffe600;
+  --merah: #e8202a;
+  --putih: #ffffff;
+  --hitam: #1a1a1a;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  color: var(--hitam);
+  background: var(--putih);
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--merah);
+  outline-offset: 2px;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 500;
+  color: var(--coklat-judul);
+}
+
+.sub {
+  margin-top: 4px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 6%;
+  background: var(--coklat);
+  color: var(--putih);
+}
+
+.brand {
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 0.9rem;
+}
+
+.nav-links a:hover { color: var(--kuning); }
+
+.btn-nav {
+  padding: 4px 12px;
+  background: var(--kuning);
+  color: var(--hitam);
+  font-weight: 500;
+}
+
+.nav-links .btn-nav:hover { color: var(--hitam); background: #fff27a; }
+
+/* ===== Hero ===== */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 6%;
+  background: var(--pink);
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--coklat-judul);
+}
+
+.hero h1 {
+  margin: 8px 0 14px;
+  font-size: clamp(2rem, 4.5vw, 3.2rem);
+  font-weight: 500;
+  line-height: 1.15;
+  color: var(--coklat-judul);
+}
+
+.hero-deskripsi {
+  max-width: 44ch;
+  font-size: 0.92rem;
+}
+
+.hero-tombol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 8px 16px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: transform 0.15s ease;
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn-merah { background: var(--merah); color: var(--putih); }
+.btn-putih { background: var(--putih); color: var(--hitam); }
+
+/* ===== Foto / placeholder ===== */
+.foto-placeholder,
+.hero-gambar img,
+.kartu-menu img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.foto-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  aspect-ratio: 4 / 3;
+  background: #fff1f7;
+  border: 2px dashed var(--coklat-judul);
+  border-radius: 8px;
+  color: var(--coklat);
+}
+
+.foto-placeholder span { font-size: 3.5rem; }
+.foto-placeholder small { font-size: 0.85rem; }
+
+.foto-menu {
+  aspect-ratio: 1 / 1;
+  margin-bottom: 10px;
+}
+
+.foto-menu span { font-size: 2.8rem; }
+
+/* ===== Menu ===== */
+.menu {
+  padding: 48px 6%;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.kartu-menu {
+  display: flex;
+  flex-direction: column;
+  padding: 12px;
+  background: var(--pink);
+  border-radius: 10px;
+}
+
+.kartu-menu h3 {
+  font-size: 1.15rem;
+  font-weight: 500;
+}
+
+.kartu-menu p {
+  margin-top: 4px;
+  font-size: 0.82rem;
+}
+
+.kartu-menu .harga {
+  margin-top: auto;
+  padding-top: 18px;
+  font-weight: 500;
+}
+
+/* ===== Keunggulan ===== */
+.keunggulan {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 0 6% 48px;
+}
+
+.poin {
+  padding-top: 10px;
+  border-top: 5px solid var(--merah);
+  max-width: 60%;
+  min-width: 200px;
+}
+
+.poin h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.poin p {
+  margin-top: 4px;
+  font-size: 0.85rem;
+}
+
+/* ===== Testimoni ===== */
+.testimoni {
+  padding: 40px 6% 48px;
+  background: var(--pink);
+}
+
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.kartu-testi {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px;
+  background: var(--putih);
+  border-radius: 8px;
+}
+
+.kartu-testi > p {
+  flex: 1;
+  font-size: 0.9rem;
+}
+
+.orang {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.orang strong { display: block; font-size: 0.9rem; }
+.orang small  { color: #555; }
+
+.avatar {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f2a900;
+  color: var(--hitam);
+  font-weight: 700;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--coklat);
+  color: var(--putih);
+}
+
+.footer-isi {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 44px 6%;
+}
+
+.footer-ajakan h2 {
+  max-width: 14ch;
+  margin-bottom: 28px;
+  font-size: 2.2rem;
+  font-weight: 500;
+  color: var(--putih);
+}
+
+.wa {
+  display: inline-block;
+  padding: 4px 8px;
+  background: var(--kuning);
+  color: var(--hitam);
+  font-weight: 500;
+}
+
+.footer-info h3 {
+  margin-top: 18px;
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: var(--kuning);
+}
+
+.footer-info h3:first-child { margin-top: 0; }
+
+.footer-info p {
+  font-size: 1.05rem;
+}
+
+.hak-cipta {
+  padding: 8px 6%;
+  background: var(--coklat-tua);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+/* ===== Tablet ===== */
+@media (max-width: 900px) {
+  .menu-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .keunggulan,
+  .testi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .poin { max-width: none; }
+}
+
+/* ===== HP ===== */
+@media (max-width: 640px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px 5%;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 32px 5%;
+  }
+
+  .menu,
+  .testimoni { padding-left: 5%; padding-right: 5%; }
+
+  .keunggulan { padding-left: 5%; padding-right: 5%; }
+
+  .footer-isi {
+    grid-template-columns: 1fr;
+    padding: 36px 5%;
+  }
+
+  .footer-ajakan h2 { font-size: 1.8rem; }
+  .footer-info h3 { font-size: 1.5rem; }
+
+  h2 { font-size: 1.6rem; }
+}
+
+@media (max-width: 420px) {
+  .menu-grid { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .btn { transition: none; }
+}
+
